@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro - Vértice Bank</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='estilo.css') }}">
+</head>
+<body>
+    
+   
+<div class = "faixa-superior">
+    <img src="{{ url_for('static', filename='images/logo.png') }}" width="200" height="auto">
+</div>
+
+    <div class="container">
+
+  <div class="faixa-vermelha">
+    <h1>Registrar-se!</h1>
+    <p>Para criar sua conta, você irá gerar um ID Vértice Bank e cadastrar seus dados de acesso para utilizar os serviços do Internet Banking.</p>
+  </div>
+
+  <div class="login-box">
+    <h2>Criar conta no Vértice Bank</h2>
+    <form method="POST" action="/registrar">
+   
+       <label for="dataNascimento">Data de nascimento</label>
+      <input type="date" id="dataNascimento" name="dataNascimento" placeholder="dd/mm/aaaa" required>
+
+      <input type="number" placeholder="CPF" name="cpf" required>
+      <input type="password" placeholder="Senha" name="senha" required>
+        <input type="password" placeholder="Repita a senha" name="senha2" required>
+      
+      <button type="submit">Cadastrar-se</button>
+       <a href="{{ url_for('login_page') }}" class="botao">Voltar</a>
+        
+         {% if Erro %}
+    <p id="Erro" style="color: red;">{{ Erro }}</p>
+    {% endif %}
+
+    </form>
+  </div>
+  
+</div>
+
+
+<h2 class = "footer"> © 2025 Vértice Bank. Todos os direitos reservados.</h2>
+
+</body>
+</html>

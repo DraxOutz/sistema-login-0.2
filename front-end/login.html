@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Login - Vértice Bank</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='estilo.css') }}">
+</head>
+<body>
+
+<div class="faixa-superior">
+   <img src="{{ url_for('static', filename='images/logo.png') }}" width="200" height="auto">
+</div>
+
+<div class="container">
+
+  <div class="faixa-vermelha">
+    <h1>Bem-vindo!</h1>
+    <p>Para realizar login é necessário possuir o ID Vértice Bank habilitado e utilizar os dados de acesso a internet do Banking.</p>
+  </div>
+
+  <div class="login-box">
+    <h2>Entre no Vértice Bank</h2>
+    <form method="POST" action="/login">
+      <input type="number" placeholder="CPF" name="cpf" required>
+      <input type="password" placeholder="Senha" name="senha" required>
+      <button type="submit">Entrar</button>
+      <a href="{{ url_for('pagina_registro') }}" class="botao">Cadastrar-se</a>
+      {% if Erro %}
+    <p id="Erro" style="color: red;">{{ Erro }}</p>
+    {% endif %}
+    </form>
+  </div>
+
+</div>
+
+<h2 class="footer"> © 2025 Vértice Bank. Todos os direitos reservados.</h2>
+
+</body>
+</html>

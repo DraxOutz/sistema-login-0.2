@@ -1,0 +1,154 @@
+body {
+  height: 100vh;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f0f0f0;
+  font-family: Arial, sans-serif;
+}
+
+.faixa-superior {
+  position: fixed;
+    border-bottom: 2px solid #ccc; /* linha cinza em baixo */
+     width: 100%;
+      text-align: left;
+      top: 0;
+       padding: 1px 0;
+}
+
+.footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+    border-top: 2px solid #ccc; /* linha cinza em cima */
+  width: 100%;
+  color: rgb(0, 0, 0);
+  text-align: center;
+  padding: 15px 0;
+  font-size: 16px;
+  z-index: 1000;
+}
+
+.container {
+  display: flex;
+  align-items: stretch;
+  height: 500px; /* ou remova pra ajustar ao conteúdo */
+  width: 800px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.1);
+  border-radius: 10px;
+  overflow: hidden; /* pra bordas ficarem legais */
+}
+
+.faixa-vermelha {
+  background-color: rgb(98, 0, 255);
+  color: white;
+  display: flex; /* pra usar flexbox */
+  flex-direction: column; /* texto vertical */
+  align-items: center; /* centraliza horizontal */
+  justify-content: center; /* centraliza vertical */
+  font-weight: bold;
+  font-size: 16px;
+  border-top-left-radius: 10px;
+  border-bottom-left-radius: 10px;
+  padding: 80px 20px; /* menos padding pra não ficar muito largo */
+  width: 350px; /* largura fixa */
+  text-align: center;
+}
+
+.saldo-box {
+  padding: 60px;
+  display: flex; /* agora flex */
+  flex-direction: column; /* empilha inputs e botão */
+  justify-content: center; /* centra verticalmente */
+  background-color: white;
+  border-radius: 0 10px 10px 0;
+  box-shadow: 0 0 15px rgba(0,0,0,0.2);
+  flex: 1; /* ocupa o restante da largura */
+}
+
+.login-box {
+  padding: 60px;
+  display: flex; /* agora flex */
+  flex-direction: column; /* empilha inputs e botão */
+  justify-content: center; /* centra verticalmente */
+  background-color: white;
+  border-radius: 0 10px 10px 0;
+  box-shadow: 0 0 15px rgba(0,0,0,0.2);
+  flex: 1; /* ocupa o restante da largura */
+}
+
+
+input {
+  background-color: #ffffff;
+  font-weight: bold;
+  font-size: 16px;
+  padding: 12px;
+  display: block;
+  margin-bottom: 15px;  /* espaço entre inputs */
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  transition: 0.3s;
+  width: 100%; /* para preencher o container */
+  box-sizing: border-box;
+}
+
+label {
+   font-size: 16px;
+  font-weight: bold;
+  display: block; 
+  margin-bottom: 8px; 
+}
+
+input[type="date"] {
+  font-family: 'Arial', sans-serif;
+  font-size: 16px;
+  color: #333;
+}
+
+input:focus {
+  outline: none;
+  border-color:  rgb(98, 0, 255);
+  box-shadow: 0 0 8px  rgb(98, 0, 255);
+}
+
+button {
+  background-color:  rgb(98, 0, 255);
+  color: white;
+  padding: 12px;
+  margin-bottom: 15px;
+  display: block;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 16px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  transition: 0.3s;
+  cursor: pointer;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.botao {
+  background-color:  rgb(98, 0, 255);
+  color: white;
+  padding: 12px;
+  margin-bottom: 15px;
+  display: block;
+  text-align: center;
+   text-decoration: none;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 16px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  transition: 0.3s;
+  cursor: pointer;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+button:hover {
+  background-color:  rgb(78, 0, 204);
+}
